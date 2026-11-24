@@ -635,7 +635,6 @@ public class FilterNatCombo extends NatCombo {
 
         // add a column to be able to resize the item width in the dropdown
         new TableColumn(this.addToFilterItemViewer.getTable(), SWT.NONE);
-        this.addToFilterItemViewer.getTable().addListener(SWT.Resize, event -> calculateColumnWidth());
 
         FormData data = new FormData();
         data.top = new FormAttachment(this.selectAllItemViewer.getControl(), 0, SWT.BOTTOM);
