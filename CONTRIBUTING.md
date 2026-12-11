@@ -43,9 +43,9 @@ Contact the project developers via the [project's "dev" mailing list](https://de
 
 The development tools with minimum versions that are used by the NatTable team are:
 
-* JDK 21
-* Eclipse 4.32 (2024-06)
-* Maven 3.9.14 with Tycho 5.0.4
+* JDK 25
+* Eclipse 4.42 (2026-12)
+* Maven 3.9.16 with Tycho 5.0.4
 * Git
 * JUnit5
 
@@ -80,7 +80,7 @@ Although not required you might want to install m2e together with the Tycho conn
 
 ### Java Requirements
 
-NatTable Core has a Java 11 and Eclipse Platform 4.16 (2020-06) as minimum requirements, so dependencies to newer Java and platform versions must be avoided.
+NatTable Core has Java 17 as minimum requirements.
 
 ### Dependencies
 

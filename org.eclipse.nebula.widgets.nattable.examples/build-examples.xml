@@ -21,34 +21,34 @@
             <fileset dir="../org.eclipse.nebula.widgets.nattable.examples/target/classes"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/ca.odell.glazedlists_1.11.0.jar"/>
+            	src="lib/ca.odell.glazedlists_1.12.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
             	src="lib/com.github.virtuald.curvesapi_1.8.0.v20230927-1624.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/com.github.weisj.jsvg_2.0.0.jar"/>
+            	src="lib/com.github.weisj.jsvg_2.2.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
             	src="lib/com.zaxxer.sparsebits_1.3.0.v20230929-1000.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.commons.commons-codec_1.21.0.jar"/>
+            	src="lib/org.apache.commons.commons-codec_1.23.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.commons.commons-collections4_4.5.0.jar"/>
+            	src="lib/org.apache.commons.commons-collections4_4.6.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
             	src="lib/org.apache.commons.commons-compress_1.28.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.commons.commons-io_2.21.0.jar"/>
+            	src="lib/org.apache.commons.commons-io_2.22.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.commons.commons-logging_1.3.5.jar"/>
+            	src="lib/org.apache.commons.commons-logging_1.4.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.commons.lang3_3.20.0.jar"/>
+            	src="lib/org.apache.commons.lang3_3.22.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
             	src="lib/org.apache.commons.math3_3.6.1.jar"/>
@@ -57,22 +57,22 @@
             	src="lib/org.apache.commons.text_1.15.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.logging.log4j.api_2.25.3.jar"/>
+            	src="lib/org.apache.logging.log4j.api_2.26.1.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.logging.log4j.to.slf4j_2.25.3.jar"/>
+            	src="lib/org.apache.logging.log4j.to.slf4j_2.26.1.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.poi_5.5.1.v20251201-1000.jar"/>
+            	src="lib/org.apache.poi_6.0.0.v20261023-1000.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.poi.ooxml_5.5.1.v20251201-1000.jar"/>
+            	src="lib/org.apache.poi.ooxml_6.0.0.v20261023-1000.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.poi.ooxml.schemas_5.5.1.v20251201-1000.jar"/>
+            	src="lib/org.apache.poi.ooxml.schemas_6.0.0.v20261023-1000.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.apache.xmlbeans_5.3.0.v20241214-0800.jar"/>
+            	src="lib/org.apache.xmlbeans_5.4.1.v20260923-1000.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
             	src="lib/org.eclipse.collections.api_13.0.0.jar"/>
@@ -81,19 +81,19 @@
             	src="lib/org.eclipse.collections.impl_13.0.0.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.eclipse.core.commands_3.12.500.v20251103-0733.jar"/>
+            	src="lib/org.eclipse.core.commands_3.13.100.v20260902-1129.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.eclipse.core.runtime_3.34.200.v20251220-0953.jar"/>
+            	src="lib/org.eclipse.core.runtime_3.35.100.v20261023-0640.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.eclipse.equinox.common_3.20.300.v20251111-0312.jar"/>
+            	src="lib/org.eclipse.equinox.common_3.21.100.v20260829-1451.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.eclipse.equinox.registry_3.12.600.v20250906-0651.jar"/>
+            	src="lib/org.eclipse.equinox.registry_3.12.700.v20261023-0641.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.eclipse.jface_3.39.0.v20260122-1511.jar"/>
+            	src="lib/org.eclipse.jface_3.41.0.v20261104-1024.jar"/>
         	<zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
             	src="lib/org.eclipse.nebula.cwt_1.2.0.202606141240.jar"/>
@@ -105,16 +105,16 @@
             	src="lib/org.eclipse.nebula.widgets.richtext_1.7.0.202606141240.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.eclipse.osgi_3.24.100.v20251215-1416.jar"/>
+            	src="lib/org.eclipse.osgi_3.25.0.v20261008-2211.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/org.eclipse.swt.svg_3.132.0.v20251202-1523.jar"/>
+            	src="lib/org.eclipse.swt.svg_3.133.200.v20261015-1633.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/slf4j.api_2.0.17.jar"/>
+            	src="lib/slf4j.api_2.0.20.jar"/>
             <zipfileset
             	excludes="about_files/*,META-INF/*.SF,META-INF/*.inf,META-INF/*.RSA,*"
-            	src="lib/slf4j.simple_2.0.17.jar"/>
+            	src="lib/slf4j.simple_2.0.20.jar"/>
         </jar>
 
     </target>

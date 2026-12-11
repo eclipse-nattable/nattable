@@ -1,29 +1,29 @@
 maven/mavencentral/com.github.virtuald/curvesapi/1.08, BSD-3-Clause AND Apache-2.0, approved, #23170
-maven/mavencentral/com.github.weisj/jsvg/2.0.0, MIT AND ((LGPL-2.1-or-later OR BSD-3-Clause) AND MIT) AND (GPL-2.0-only WITH Classpath-exception-2.0 AND MIT) AND (MIT AND Zlib), approved, #23940
-maven/mavencentral/com.glazedlists/glazedlists/1.11.0, MPL-2.0 AND Apache-2.0, approved, CQ20790
-maven/mavencentral/com.ibm.icu/icu4j/78.2, Unicode-TOU, approved, #25557
+maven/mavencentral/com.github.weisj/jsvg/2.2.0, MIT AND ((LGPL-2.1-or-later OR BSD-3-Clause) AND MIT) AND (GPL-2.0-only WITH Classpath-exception-2.0 AND MIT) AND (MIT AND Zlib), approved, #31347
+maven/mavencentral/com.glazedlists/glazedlists/1.12.0, Apache-2.0 AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause, approved, #32896
 maven/mavencentral/com.zaxxer/SparseBitSet/1.3, Apache-2.0, approved, #10726
-maven/mavencentral/commons-codec/commons-codec/1.21.0, Apache-2.0 AND (Apache-2.0 AND BSD-3-Clause), approved, #25780
-maven/mavencentral/commons-io/commons-io/2.21.0, Apache-2.0, approved, #24652
+maven/mavencentral/commons-codec/commons-codec/1.23.0, (Apache-2.0 AND BSD-3-Clause), approved, #32388
+maven/mavencentral/commons-io/commons-io/2.11.0, Apache-2.0, approved, CQ23745
+maven/mavencentral/commons-io/commons-io/2.22.0, Apache-2.0, approved, #27491
 maven/mavencentral/commons-jxpath/commons-jxpath/1.3, Apache-2.0, approved, CQ10790
-maven/mavencentral/commons-logging/commons-logging/1.3.5, Apache-2.0, approved, #11783
-maven/mavencentral/jakarta.annotation/jakarta.annotation-api/2.1.1, EPL-2.0 OR GPL-2.0-only with Classpath-exception-2.0, approved, ee4j.ca
-maven/mavencentral/jakarta.inject/jakarta.inject-api/2.0.1, Apache-2.0, approved, ee4j.cdi
-maven/mavencentral/net.java.dev.jna/jna-platform/5.18.1, Apache-2.0 OR LGPL-2.1-or-later, approved, #23406
-maven/mavencentral/net.java.dev.jna/jna/5.18.1, Apache-2.0 AND LGPL-2.1-or-later, approved, #23404
-maven/mavencentral/org.apache.aries.spifly/org.apache.aries.spifly.dynamic.bundle/1.3.7, Apache-2.0, approved, #15243
-maven/mavencentral/org.apache.commons/commons-collections4/4.5.0, Apache-2.0 AND LicenseRef-Public-Domain, approved, #20791
+maven/mavencentral/commons-logging/commons-logging/1.0.4, Apache-2.0, approved, CQ1029
+maven/mavencentral/commons-logging/commons-logging/1.4.0, Apache-2.0, approved, #28856
+maven/mavencentral/jakarta.annotation/jakarta.annotation-api/2.1.1, EPL-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0, approved, #8018
+maven/mavencentral/jakarta.inject/jakarta.inject-api/2.0.1, Apache-2.0, approved, #25006
+maven/mavencentral/net.java.dev.jna/jna-platform/5.19.1, Apache-2.0 OR LGPL-2.1-or-later, approved, #28587
+maven/mavencentral/net.java.dev.jna/jna/5.19.1, Apache-2.0 AND LGPL-2.1-or-later, approved, #28573
+maven/mavencentral/org.apache.commons/commons-collections4/4.6.0, Apache-2.0 AND CC-PDDC, approved, #30111
 maven/mavencentral/org.apache.commons/commons-compress/1.28.0, Apache-2.0 AND (Apache-2.0 AND BSD-3-Clause), approved, #22677
 maven/mavencentral/org.apache.commons/commons-lang3/3.18.0, Apache-2.0, approved, #22470
-maven/mavencentral/org.apache.commons/commons-lang3/3.20.0, Apache-2.0, approved, #24711
+maven/mavencentral/org.apache.commons/commons-lang3/3.22.0, Apache-2.0, approved, #33221
 maven/mavencentral/org.apache.commons/commons-math3/3.6.1, Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause, approved, CQ22025
 maven/mavencentral/org.apache.commons/commons-text/1.15.0, Apache-2.0, approved, #25194
 maven/mavencentral/org.apache.felix/org.apache.felix.gogo.command/1.1.2, Apache-2.0, approved, #17675
-maven/mavencentral/org.apache.felix/org.apache.felix.gogo.runtime/1.1.6, Apache-2.0 AND MIT, approved, CQ22929
+maven/mavencentral/org.apache.felix/org.apache.felix.gogo.runtime/1.2.0, (Apache-2.0 AND MIT), approved, #32906
 maven/mavencentral/org.apache.felix/org.apache.felix.gogo.shell/1.1.4, Apache-2.0, approved, #17670
-maven/mavencentral/org.apache.felix/org.apache.felix.scr/2.2.14, Apache-2.0, approved, #15367
-maven/mavencentral/org.apache.logging.log4j/log4j-api/2.25.3, Apache-2.0, approved, #21940
-maven/mavencentral/org.apache.logging.log4j/log4j-to-slf4j/2.25.3, Apache-2.0, approved, #21937
+maven/mavencentral/org.apache.felix/org.apache.felix.scr/2.3.0, Apache-2.0, approved, #32907
+maven/mavencentral/org.apache.logging.log4j/log4j-api/2.26.1, Apache-2.0, approved, #27998
+maven/mavencentral/org.apache.logging.log4j/log4j-to-slf4j/2.26.1, Apache-2.0, approved, #27999
 maven/mavencentral/org.apache.poi/poi-ooxml-lite/5.4.1, Apache-2.0 AND MIT AND Apache-2.0 AND W3C-19980720, approved, #18529
 maven/mavencentral/org.apache.poi/poi-ooxml/5.4.1, Apache-2.0 AND MIT AND Apache-2.0, approved, #18527
 maven/mavencentral/org.apache.poi/poi/5.4.1, Apache-2.0 AND (Apache-2.0 AND MIT), approved, #18526
@@ -38,26 +38,25 @@ maven/mavencentral/org.apiguardian/apiguardian-api/1.1.2, Apache-2.0, approved, 
 maven/mavencentral/org.codehaus.mojo/animal-sniffer-annotations/1.9, MIT, approved, #17663
 maven/mavencentral/org.eclipse.collections/eclipse-collections-api/13.0.0, EPL-1.0 OR BSD-3-Clause, approved, technology.collections
 maven/mavencentral/org.eclipse.collections/eclipse-collections/13.0.0, EPL-1.0 OR BSD-3-Clause, approved, technology.collections
-maven/mavencentral/org.eclipse.emf/org.eclipse.emf.common/2.45.0, EPL-2.0, approved, modeling.emf
-maven/mavencentral/org.eclipse.emf/org.eclipse.emf.ecore.change/2.17.0, EPL-2.0, approved, modeling.emf
-maven/mavencentral/org.eclipse.emf/org.eclipse.emf.ecore.xmi/2.40.0, EPL-2.0, approved, modeling.emf
-maven/mavencentral/org.eclipse.emf/org.eclipse.emf.ecore/2.42.0, EPL-2.0, approved, modeling.emf
-maven/mavencentral/org.eclipse.jetty.toolchain/jetty-servlet-api/4.0.9, EPL-2.0 OR Apache-2.0, approved, rt.jetty
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.core.feature/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.core.test/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.core/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.dataset/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.examples.e4.feature/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.examples.e4/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.examples/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.e4.feature/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.e4/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.glazedlists.feature/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.glazedlists/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.nebula.feature/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.nebula/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.poi.feature/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
-maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.poi/2.7.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.emf/org.eclipse.emf.common/2.47.0, EPL-2.0, approved, modeling.emf
+maven/mavencentral/org.eclipse.emf/org.eclipse.emf.ecore.change/2.18.0, EPL-2.0, approved, modeling.emf
+maven/mavencentral/org.eclipse.emf/org.eclipse.emf.ecore.xmi/2.41.0, EPL-2.0, approved, modeling.emf
+maven/mavencentral/org.eclipse.emf/org.eclipse.emf.ecore/2.44.0, EPL-2.0, approved, modeling.emf
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.core.feature/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.core.test/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.core/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.dataset/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.examples.e4.feature/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.examples.e4/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.examples/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.e4.feature/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.e4/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.glazedlists.feature/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.glazedlists/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.nebula.feature/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.nebula/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.poi.feature/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
+maven/mavencentral/org.eclipse.nebula.widgets.nattable/org.eclipse.nebula.widgets.nattable.extension.poi/2.8.0-SNAPSHOT, EPL-2.0, approved, technology.nebula.nattable
 maven/mavencentral/org.eclipse.platform/org.eclipse.core.commands/3.12.100, EPL-2.0, approved, eclipse.platform
 maven/mavencentral/org.eclipse.platform/org.eclipse.core.contenttype/3.9.400, EPL-2.0, approved, eclipse.platform
 maven/mavencentral/org.eclipse.platform/org.eclipse.core.expressions/3.9.400, EPL-2.0, approved, eclipse.platform
@@ -84,172 +83,162 @@ maven/mavencentral/org.eclipse.platform/org.eclipse.equinox.registry/3.12.100, E
 maven/mavencentral/org.eclipse.platform/org.eclipse.jface/3.34.0, EPL-2.0, approved, eclipse.platform
 maven/mavencentral/org.eclipse.platform/org.eclipse.osgi/3.20.0, EPL-2.0, approved, eclipse.platform
 maven/mavencentral/org.eclipse.platform/org.eclipse.swt/3.126.0, EPL-2.0, approved, eclipse.platform
-maven/mavencentral/org.junit.jupiter/junit-jupiter-api/5.14.3, EPL-2.0, approved, #23721
-maven/mavencentral/org.junit.jupiter/junit-jupiter-engine/5.14.3, EPL-2.0, approved, #23719
-maven/mavencentral/org.junit.jupiter/junit-jupiter-params/5.14.3, EPL-2.0, approved, #23727
-maven/mavencentral/org.junit.platform/junit-platform-commons/1.14.3, EPL-2.0, approved, #23723
-maven/mavencentral/org.junit.platform/junit-platform-engine/1.14.3, EPL-2.0, approved, #23726
-maven/mavencentral/org.junit.platform/junit-platform-launcher/1.14.3, EPL-2.0, approved, #23718
-maven/mavencentral/org.junit.platform/junit-platform-suite-api/1.14.3, EPL-2.0, approved, #23725
-maven/mavencentral/org.junit.platform/junit-platform-suite-commons/1.14.3, EPL-2.0, approved, #23722
-maven/mavencentral/org.junit.platform/junit-platform-suite-engine/1.14.3, EPL-2.0, approved, #23717
+maven/mavencentral/org.junit.jupiter/junit-jupiter-api/5.14.4, EPL-2.0, approved, #23721
+maven/mavencentral/org.junit.jupiter/junit-jupiter-engine/5.14.4, EPL-2.0, approved, #23719
+maven/mavencentral/org.junit.jupiter/junit-jupiter-params/5.14.4, EPL-2.0, approved, #23727
+maven/mavencentral/org.junit.platform/junit-platform-commons/1.14.4, EPL-2.0, approved, #23723
+maven/mavencentral/org.junit.platform/junit-platform-engine/1.14.4, EPL-2.0, approved, #23726
+maven/mavencentral/org.junit.platform/junit-platform-launcher/1.14.4, EPL-2.0, approved, #23718
+maven/mavencentral/org.junit.platform/junit-platform-suite-api/1.14.4, EPL-2.0, approved, #23725
+maven/mavencentral/org.junit.platform/junit-platform-suite-commons/1.14.4, EPL-2.0, approved, #23722
+maven/mavencentral/org.junit.platform/junit-platform-suite-engine/1.14.4, EPL-2.0, approved, #23717
 maven/mavencentral/org.opentest4j/opentest4j/1.3.0, Apache-2.0, approved, #9713
-maven/mavencentral/org.osgi/org.osgi.namespace.extender/1.0.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.namespace.implementation/1.0.0, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.cm/1.6.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.component/1.5.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.device/1.1.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.event/1.4.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.http.whiteboard/1.1.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.metatype/1.4.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.prefs/1.1.2, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.provisioning/1.2.0, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.upnp/1.2.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.useradmin/1.1.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.service.wireadmin/1.0.2, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.util.function/1.2.0, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.util.measurement/1.0.2, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.util.position/1.0.1, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.util.promise/1.3.0, Apache-2.0, approved, technology.osgi-technology
-maven/mavencentral/org.osgi/org.osgi.util.xml/1.0.2, Apache-2.0, approved, technology.osgi-technology
+maven/mavencentral/org.osgi/org.osgi.namespace.extender/1.0.1, Apache-1.1 AND Apache-2.0, approved, #17638
+maven/mavencentral/org.osgi/org.osgi.namespace.implementation/1.0.0, Apache-1.1 AND Apache-2.0, approved, #17650
+maven/mavencentral/org.osgi/org.osgi.service.cm/1.6.1, Apache-2.0, approved, #18262
+maven/mavencentral/org.osgi/org.osgi.service.component/1.5.1, Apache-2.0, approved, #5389
+maven/mavencentral/org.osgi/org.osgi.service.device/1.1.1, Apache-2.0, approved, #15335
+maven/mavencentral/org.osgi/org.osgi.service.event/1.4.1, Apache-2.0, approved, #15500
+maven/mavencentral/org.osgi/org.osgi.service.metatype/1.4.1, Apache-2.0, approved, #15382
+maven/mavencentral/org.osgi/org.osgi.service.prefs/1.1.2, Apache-2.0, approved, #15379
+maven/mavencentral/org.osgi/org.osgi.service.provisioning/1.2.0, Apache-1.1 AND Apache-2.0, approved, #17681
+maven/mavencentral/org.osgi/org.osgi.service.upnp/1.2.1, Apache-2.0, approved, #15268
+maven/mavencentral/org.osgi/org.osgi.service.useradmin/1.1.1, Apache-2.0, approved, #15323
+maven/mavencentral/org.osgi/org.osgi.service.wireadmin/1.0.2, Apache-2.0, approved, #15398
+maven/mavencentral/org.osgi/org.osgi.util.function/1.2.0, Apache-2.0, approved, #29269
+maven/mavencentral/org.osgi/org.osgi.util.measurement/1.0.2, Apache-2.0, approved, #17679
+maven/mavencentral/org.osgi/org.osgi.util.position/1.0.1, Apache-1.1 AND Apache-2.0, approved, #17683
+maven/mavencentral/org.osgi/org.osgi.util.promise/1.3.0, Apache-2.0, approved, #5266
+maven/mavencentral/org.osgi/org.osgi.util.xml/1.0.2, Apache-2.0, approved, #15377
 maven/mavencentral/org.osgi/osgi.annotation/8.0.1, Apache-2.0, approved, #6909
 maven/mavencentral/org.osgi/osgi.annotation/8.1.0, Apache-2.0, approved, #29271
-maven/mavencentral/org.ow2.asm/asm-analysis/9.9.1, BSD-3-Clause, approved, #25263
-maven/mavencentral/org.ow2.asm/asm-commons/9.9.1, BSD-3-Clause, approved, #25265
-maven/mavencentral/org.ow2.asm/asm-tree/9.9.1, BSD-3-Clause, approved, #25267
-maven/mavencentral/org.ow2.asm/asm-util/9.9.1, BSD-3-Clause, approved, #25266
-maven/mavencentral/org.ow2.asm/asm/9.9.1, BSD-3-Clause, approved, #25264
-maven/mavencentral/org.slf4j/slf4j-api/2.0.17, MIT, approved, #5915
-maven/mavencentral/org.slf4j/slf4j-simple/2.0.17, MIT, approved, #10372
+maven/mavencentral/org.slf4j/slf4j-api/2.0.20, MIT, approved, #5915
+maven/mavencentral/org.slf4j/slf4j-simple/2.0.20, MIT, approved, #10372
 maven/mavencentral/xml-apis/xml-apis-ext/1.3.04, Apache-2.0, approved, CQ1448
-p2/orbit/p2.eclipse.feature/org.eclipse.e4.rcp/4.39.0.v20260225-1014, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.feature/org.eclipse.equinox.executable/3.8.3200.v20260203-2149, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.feature/org.eclipse.e4.rcp/4.42.0.v20261118-0924, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.feature/org.eclipse.equinox.executable/3.8.3500.v20261112-0743, EPL-2.0, approved, eclipse.equinox
 p2/orbit/p2.eclipse.feature/org.eclipse.license/2.0.2.v20181016-2210, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.feature/org.eclipse.rcp/4.39.0.v20260226-0420, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.feature/org.eclipse.rcp/4.42.0.v20261125-2300, EPL-2.0, approved, eclipse.platform
 p2/orbit/p2.eclipse.plugin/assertj-core/3.27.7, Apache-2.0, approved, #23383
 p2/orbit/p2.eclipse.plugin/com.github.virtuald.curvesapi/1.8.0.v20230927-1624, BSD-3-Clause AND Apache-2.0, approved, #10948
-p2/orbit/p2.eclipse.plugin/com.sun.jna/5.18.1.v20251001-0800, Apache-2.0 AND LGPL-2.1-or-later, approved, #23405
+p2/orbit/p2.eclipse.plugin/com.sun.jna/5.19.1.v20260612-1000, Apache-2.0 AND LGPL-2.1-or-later, approved, #28607
 p2/orbit/p2.eclipse.plugin/com.zaxxer.sparsebits/1.3.0.v20230929-1000, Apache-2.0, approved, #11080
-p2/orbit/p2.eclipse.plugin/junit-jupiter-migrationsupport/5.14.4, EPL-2.0, approved, #30422
-p2/orbit/p2.eclipse.plugin/junit-platform-runner/1.14.4, EPL-2.0, approved, #30423
-p2/orbit/p2.eclipse.plugin/junit-vintage-engine/5.14.4, EPL-2.0, approved, #30421
-p2/orbit/p2.eclipse.plugin/net.bytebuddy.byte-buddy/1.18.12, Apache-2.0 AND BSD-3-Clause, approved, #24658
-p2/orbit/p2.eclipse.plugin/org.apache.batik.anim/1.19.0.v20250506-1400, Apache-2.0, approved, #20959
-p2/orbit/p2.eclipse.plugin/org.apache.batik.awt.util/1.19.0.v20250506-1400, Apache-2.0, approved, #20953
-p2/orbit/p2.eclipse.plugin/org.apache.batik.bridge/1.19.0.v20250506-1400, Apache-2.0, approved, #20970
-p2/orbit/p2.eclipse.plugin/org.apache.batik.constants/1.19.0.v20250506-1400, Apache-2.0, approved, #29270
-p2/orbit/p2.eclipse.plugin/org.apache.batik.css/1.19.0.v20250506-1400, Apache-2.0, approved, #20938
-p2/orbit/p2.eclipse.plugin/org.apache.batik.dom.svg/1.19.0.v20250506-1400, Apache-2.0 AND W3C, approved, #20950
-p2/orbit/p2.eclipse.plugin/org.apache.batik.dom/1.19.0.v20250506-1400, Apache-2.0 AND W3C, approved, #20974
-p2/orbit/p2.eclipse.plugin/org.apache.batik.ext/1.19.0.v20250506-1400, Apache-2.0 AND W3C, approved, #20940
-p2/orbit/p2.eclipse.plugin/org.apache.batik.gvt/1.19.0.v20250506-1400, Apache-2.0, approved, #20966
-p2/orbit/p2.eclipse.plugin/org.apache.batik.i18n/1.19.0.v20250506-1400, Apache-2.0, approved, #20946
-p2/orbit/p2.eclipse.plugin/org.apache.batik.parser/1.19.0.v20250506-1400, Apache-2.0, approved, #20937
-p2/orbit/p2.eclipse.plugin/org.apache.batik.script/1.19.0.v20250506-1400, Apache-2.0, approved, #20936
-p2/orbit/p2.eclipse.plugin/org.apache.batik.svggen/1.19.0.v20250506-1400, Apache-2.0, approved, #20943
-p2/orbit/p2.eclipse.plugin/org.apache.batik.util/1.19.0.v20250506-1400, Apache-2.0, approved, #20973
-p2/orbit/p2.eclipse.plugin/org.apache.batik.xml/1.19.0.v20250506-1400, Apache-2.0, approved, #20944
-p2/orbit/p2.eclipse.plugin/org.apache.poi.ooxml.schemas/5.5.1.v20251201-1000, Apache-2.0 AND MIT AND Apache-2.0 AND W3C-19980720, approved, #24698
-p2/orbit/p2.eclipse.plugin/org.apache.poi.ooxml/5.5.1.v20251201-1000, Apache-2.0 AND MIT AND Apache-2.0, approved, #24696
-p2/orbit/p2.eclipse.plugin/org.apache.poi/5.5.1.v20251201-1000, Apache-2.0 AND (Apache-2.0 AND MIT), approved, #24697
+p2/orbit/p2.eclipse.plugin/junit-jupiter-migrationsupport/5.14.5, EPL-2.0, approved, #30422
+p2/orbit/p2.eclipse.plugin/junit-platform-runner/1.14.5, EPL-2.0, approved, #30423
+p2/orbit/p2.eclipse.plugin/junit-vintage-engine/5.14.5, EPL-2.0, approved, #30421
+p2/orbit/p2.eclipse.plugin/net.bytebuddy.byte-buddy/1.18.17, Apache-2.0 AND BSD-3-Clause, approved, #24658
+p2/orbit/p2.eclipse.plugin/org.apache.batik.anim/1.20.0.v20261020-1000, Apache-2.0, approved, #32518
+p2/orbit/p2.eclipse.plugin/org.apache.batik.awt.util/1.20.0.v20261020-1000, Apache-2.0, approved, #32517
+p2/orbit/p2.eclipse.plugin/org.apache.batik.bridge/1.20.0.v20261020-1000, Apache-2.0, approved, #32515
+p2/orbit/p2.eclipse.plugin/org.apache.batik.constants/1.20.0.v20261020-1000, Apache-2.0, approved, #32508
+p2/orbit/p2.eclipse.plugin/org.apache.batik.css/1.20.0.v20261020-1000, Apache-2.0, approved, #32512
+p2/orbit/p2.eclipse.plugin/org.apache.batik.dom.svg/1.20.0.v20261020-1000, Apache-2.0 AND W3C, approved, #32522
+p2/orbit/p2.eclipse.plugin/org.apache.batik.dom/1.20.0.v20261020-1000, Apache-2.0 AND W3C, approved, #32513
+p2/orbit/p2.eclipse.plugin/org.apache.batik.ext/1.20.0.v20261020-1000, Apache-2.0 AND W3C, approved, #32511
+p2/orbit/p2.eclipse.plugin/org.apache.batik.gvt/1.20.0.v20261020-1000, Apache-2.0, approved, #32509
+p2/orbit/p2.eclipse.plugin/org.apache.batik.i18n/1.20.0.v20261020-1000, Apache-2.0, approved, #32526
+p2/orbit/p2.eclipse.plugin/org.apache.batik.parser/1.20.0.v20261020-1000, Apache-2.0, approved, #32519
+p2/orbit/p2.eclipse.plugin/org.apache.batik.script/1.20.0.v20261020-1000, Apache-2.0, approved, #32525
+p2/orbit/p2.eclipse.plugin/org.apache.batik.svggen/1.20.0.v20261020-1000, Apache-2.0, approved, #32523
+p2/orbit/p2.eclipse.plugin/org.apache.batik.util/1.20.0.v20261020-1000, Apache-2.0, approved, #32510
+p2/orbit/p2.eclipse.plugin/org.apache.batik.xml/1.20.0.v20261020-1000, Apache-2.0, approved, #32528
+p2/orbit/p2.eclipse.plugin/org.apache.poi.ooxml.schemas/6.0.0.v20261023-1000, Apache-2.0 AND MIT AND W3C-19980720, approved, #32680
+p2/orbit/p2.eclipse.plugin/org.apache.poi.ooxml/6.0.0.v20261023-1000, Apache-2.0 AND MIT, approved, #32678
+p2/orbit/p2.eclipse.plugin/org.apache.poi/6.0.0.v20261023-1000, (Apache-2.0 AND MIT), approved, #32679
 p2/orbit/p2.eclipse.plugin/org.apache.servicemix.bundles.junit/4.13.2.1, EPL-1.0 AND Apache-2.0, approved, #12839
-p2/orbit/p2.eclipse.plugin/org.apache.xmlbeans/5.3.0.v20241214-0800, Apache-2.0 AND W3C-19980720, approved, #17930
-p2/orbit/p2.eclipse.plugin/org.apache.xmlgraphics/2.11.0.v20250506-1400, Apache-2.0 AND Adobe-Glyph AND BSD-3-Clause, approved, #20963
+p2/orbit/p2.eclipse.plugin/org.apache.xmlbeans/5.4.1.v20260923-1000, Apache-2.0 AND W3C-19980720, approved, #30487
+p2/orbit/p2.eclipse.plugin/org.apache.xmlgraphics/2.12.0.v20261020-1000, Apache-2.0 AND Adobe-Glyph AND BSD-3-Clause, approved, #32521
 p2/orbit/p2.eclipse.plugin/org.apiguardian.api/1.1.2, Apache-2.0, approved, #17641
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.commands/3.12.500.v20251103-0733, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.contenttype/3.9.800.v20251105-1620, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding.beans/1.10.500.v20250916-0941, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding.observable/1.13.500.v20251103-0735, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding.property/1.10.500.v20250916-0931, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding/1.13.700.v20251023-1511, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.expressions/3.9.500.v20250608-0434, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.jobs/3.15.700.v20250725-1147, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.core.runtime/3.34.200.v20251220-0953, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.commands/1.1.700.v20250916-0927, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.contexts/1.13.200.v20250609-0437, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.di.annotations/1.8.400.v20240413-1529, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.di.extensions.supplier/0.17.1000.v20260130-1147, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.commands/3.13.100.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.contenttype/3.9.1000.v20261023-0640, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding.beans/1.10.600.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding.observable/1.13.600.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding.property/1.10.600.v20261012-0651, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.databinding/1.13.900.v20260902-1147, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.expressions/3.9.800.v20261023-0640, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.jobs/3.15.900.v20260604-0622, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.core.runtime/3.35.100.v20261023-0640, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.commands/1.1.900.v20260902-1147, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.contexts/1.13.300.v20260605-0605, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.di.annotations/1.8.500.v20260307-0017, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.di.extensions.supplier/0.17.1300.v20260929-1430, EPL-2.0, approved, eclipse.platform
 p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.di.extensions/0.18.300.v20240413-1529, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.di/1.9.700.v20250609-0907, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.services/2.5.300.v20251112-1253, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.di/1.9.1000.v20260831-1412, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.core.services/2.5.400.v20260430-1313, EPL-2.0, approved, eclipse.platform
 p2/orbit/p2.eclipse.plugin/org.eclipse.e4.emf.xpath/0.6.100.v20251103-0738, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.bindings/0.15.0.v20251216-1230, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.css.core/0.14.600.v20251112-0859, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.css.swt.theme/0.15.0.v20251216-1230, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.css.swt/0.16.0.v20251216-1230, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.di/1.5.700.v20250917-0901, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.dialogs/1.7.0.v20251222-0947, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.model.workbench/2.4.700.v20251029-0840, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.progress/0.5.0.v20251217-1052, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.services/1.6.600.v20251023-1358, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.swt.gtk/1.2.200.v20240416-0658, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.swt.win32/1.2.300.v20240416-0658, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.widgets/1.5.0.v20251217-1052, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.addons.swt/1.6.0.v20251216-1230, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.renderers.swt.cocoa/0.14.600.v20260123-2255, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.renderers.swt/0.17.0.v20260131-0926, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.swt/0.18.0.v20260119-0835, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench/1.18.200.v20260124-1751, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench3/0.18.0.v20251216-1230, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.emf.common/2.45.0.v20251210-1145, EPL-2.0, approved, modeling.emf
-p2/orbit/p2.eclipse.plugin/org.eclipse.emf.ecore.change/2.17.0.v20250910-1205, EPL-2.0, approved, modeling.emf
-p2/orbit/p2.eclipse.plugin/org.eclipse.emf.ecore.xmi/2.40.0.v20251210-1145, EPL-2.0, approved, modeling.emf
-p2/orbit/p2.eclipse.plugin/org.eclipse.emf.ecore/2.42.0.v20251210-1145, EPL-2.0, approved, modeling.emf
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.app/1.7.600.v20251211-1038, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.bindings/0.15.300.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.css.core/0.14.900.v20261023-0643, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.css.swt.theme/0.15.300.v20261023-0643, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.css.swt/0.17.200.v20261110-2159, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.di/1.5.800.v20260928-1337, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.dialogs/1.7.300.v20261103-1726, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.model.workbench/2.4.1000.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.progress/0.5.200.v20261021-0640, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.services/1.6.800.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.widgets/1.5.100.v20261101-1514, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.addons.swt/1.6.200.v20261103-1321, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.renderers.swt.cocoa/0.14.800.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.renderers.swt/0.18.200.v20261117-1210, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench.swt/0.18.300.v20261108-0852, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench/1.18.400.v20261023-0643, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.e4.ui.workbench3/0.18.100.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.emf.common/2.47.0.v20261109-1524, EPL-2.0, approved, modeling.emf
+p2/orbit/p2.eclipse.plugin/org.eclipse.emf.ecore.change/2.18.0.v20260704-1256, EPL-2.0, approved, modeling.emf
+p2/orbit/p2.eclipse.plugin/org.eclipse.emf.ecore.xmi/2.41.0.v20260704-1256, EPL-2.0, approved, modeling.emf
+p2/orbit/p2.eclipse.plugin/org.eclipse.emf.ecore/2.44.0.v20261120-1128, EPL-2.0, approved, modeling.emf
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.app/1.7.700.v20261023-0641, EPL-2.0, approved, eclipse.equinox
 p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.bidi/1.5.400.v20250715-0436, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.common/3.20.300.v20251111-0312, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.common/3.21.100.v20260829-1451, EPL-2.0, approved, eclipse.equinox
 p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.console/1.4.1100.v20250722-0745, EPL-2.0, approved, eclipse.equinox
 p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.event/1.7.300.v20250518-0609, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.http.service.api/1.2.102.v20250520-0629, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher.cocoa.macosx.x86_64/1.2.1400.v20250801-0854, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher.gtk.linux.x86_64/1.2.1500.v20250801-0854, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher.win32.win32.x86_64/1.3.0.v20260203-2149, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher/1.7.100.v20251111-0406, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.preferences/3.12.100.v20251111-0704, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.registry/3.12.600.v20250906-0651, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher.cocoa.macosx.x86_64/1.2.1700.v20261112-0743, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher.gtk.linux.x86_64/1.2.1700.v20261028-1246, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher.win32.win32.x86_64/1.3.200.v20261028-1246, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.launcher/1.8.0.v20260804-1928, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.preferences/3.12.200.v20261023-0641, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.registry/3.12.700.v20261023-0641, EPL-2.0, approved, eclipse.equinox
 p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.simpleconfigurator/1.5.700.v20251111-1031, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.help/3.11.0.v20251227-1159, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.jface.databinding/1.16.0.v20251216-1230, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.jface.notifications/0.8.0.v20251217-0909, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.jface/3.39.0.v20260122-1511, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.equinox.spi/1.0.0.v20261009-1945, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.help/3.11.300.v20261023-0640, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.jface.databinding/1.16.100.v20261104-1024, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.jface.notifications/0.8.200.v20261013-0435, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.jface/3.41.0.v20261104-1024, EPL-2.0, approved, eclipse.platform
 p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.cwt/1.2.0.202606141240, EPL-2.0, approved, technology.nebula
 p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.cdatetime/1.6.0.202606141240, EPL-2.0, approved, technology.nebula
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.core.test/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.core/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.dataset/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.examples.e4/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.examples/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.e4/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.glazedlists.test/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.glazedlists/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.nebula.test/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.nebula/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
-p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.poi/2.7.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.core.test/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.core/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.dataset/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.examples.e4/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.examples/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.e4/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.glazedlists.test/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.glazedlists/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.nebula.test/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.nebula/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
+p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.nattable.extension.poi/2.8.0.qualifier, EPL-2.0, approved, technology.nebula.nattable
 p2/orbit/p2.eclipse.plugin/org.eclipse.nebula.widgets.richtext/1.7.0.202606141240, EPL-2.0, approved, technology.nebula
 p2/orbit/p2.eclipse.plugin/org.eclipse.orbit.xml-apis-ext/1.0.0.v20240917-0534, EPL-2.0, approved, tools.orbit
-p2/orbit/p2.eclipse.plugin/org.eclipse.osgi.compatibility.state/1.3.0.v20251022-1724, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.osgi.services/3.12.300.v20250707-1221, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.osgi.compatibility.state/1.3.100.v20260909-1123, EPL-2.0, approved, eclipse.equinox
 p2/orbit/p2.eclipse.plugin/org.eclipse.osgi.util/3.7.400.v20250516-0916, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.osgi/3.24.100.v20251215-1416, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.eclipse.plugin/org.eclipse.rcp/4.39.0.v20260226-0420, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.swt.cocoa.macosx.x86_64/3.133.0.v20260225-1014, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.swt.gtk.linux.x86_64/3.133.0.v20260225-1014, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.swt.svg/3.132.0.v20251202-1523, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.swt.win32.win32.x86_64/3.133.0.v20260225-1014, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.swt/3.133.0.v20260225-1014, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.ui.cocoa/1.3.400.v20260123-2255, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.ui.workbench/3.138.0.v20260204-1601, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.ui/3.208.0.v20251219-1043, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.update.configurator/3.5.1000.v20260130-1253, EPL-2.0, approved, eclipse.platform
-p2/orbit/p2.eclipse.plugin/org.eclipse.urischeme/1.3.600.v20251023-1158, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.osgi/3.25.0.v20261008-2211, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.eclipse.plugin/org.eclipse.rcp/4.42.0.v20261125-2300, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.swt.cocoa.macosx.x86_64/3.136.0.v20261118-0924, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.swt.gtk.linux.x86_64/3.136.0.v20261118-0924, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.swt.svg/3.133.200.v20261015-1633, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.swt.win32.win32.x86_64/3.136.0.v20261118-0924, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.swt/3.136.0.v20261118-0924, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.ui.cocoa/1.3.600.v20260902-1129, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.ui.workbench/3.141.0.v20261104-1024, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.ui/3.210.0.v20261103-1321, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.update.configurator/3.5.1200.v20260831-0701, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.eclipse.urischeme/1.3.700.v20260902-1129, EPL-2.0, approved, eclipse.platform
 p2/orbit/p2.eclipse.plugin/org.hamcrest/2.2.0, BSD-3-Clause, approved, #3891
-p2/orbit/p2.eclipse.plugin/org.osgi.test.assertj.framework/1.3.0, Apache-2.0, approved, technology.osgi
-p2/orbit/p2.eclipse.plugin/org.osgi.test.assertj.log/1.3.0, Apache-2.0, approved, technology.osgi
-p2/orbit/p2.eclipse.plugin/org.osgi.test.assertj.promise/1.3.0, Apache-2.0, approved, technology.osgi
-p2/orbit/p2.eclipse.plugin/org.osgi.test.common/1.3.0, Apache-2.0, approved, technology.osgi
-p2/orbit/p2.eclipse.plugin/org.osgi.test.junit5.cm/1.3.0, Apache-2.0, approved, technology.osgi
-p2/orbit/p2.eclipse.plugin/org.osgi.test.junit5/1.3.0, Apache-2.0, approved, technology.osgi
-p2/orbit/p2.p2.installable.unit/org.eclipse.equinox.executable_root.cocoa.macosx.x86_64/3.8.3200.v20260203-2149, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.p2.installable.unit/org.eclipse.equinox.executable_root.gtk.linux.x86_64/3.8.3200.v20260203-2149, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.p2.installable.unit/org.eclipse.equinox.executable_root.win32.win32.x86_64/3.8.3200.v20260203-2149, EPL-2.0, approved, eclipse.equinox
-p2/orbit/p2.p2.installable.unit/org.eclipse.rcp_root/4.39.0.v20260226-0420, EPL-2.0, approved, eclipse.platform
+p2/orbit/p2.eclipse.plugin/org.osgi.test.assertj.framework/1.4.0, Apache-2.0, approved, technology.osgi
+p2/orbit/p2.eclipse.plugin/org.osgi.test.assertj.log/1.4.0, Apache-2.0, approved, technology.osgi
+p2/orbit/p2.eclipse.plugin/org.osgi.test.assertj.promise/1.4.0, Apache-2.0, approved, technology.osgi
+p2/orbit/p2.eclipse.plugin/org.osgi.test.common/1.4.0, Apache-2.0, approved, technology.osgi
+p2/orbit/p2.eclipse.plugin/org.osgi.test.junit5.cm/1.4.0, Apache-2.0, approved, technology.osgi
+p2/orbit/p2.eclipse.plugin/org.osgi.test.junit5/1.4.0, Apache-2.0, approved, technology.osgi
+p2/orbit/p2.p2.installable.unit/org.eclipse.equinox.executable_root.cocoa.macosx.x86_64/3.8.3500.v20261112-0743, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.p2.installable.unit/org.eclipse.equinox.executable_root.gtk.linux.x86_64/3.8.3500.v20261112-0743, EPL-2.0, approved, eclipse.equinox
+p2/orbit/p2.p2.installable.unit/org.eclipse.equinox.executable_root.win32.win32.x86_64/3.8.3500.v20261112-0743, EPL-2.0, approved, eclipse.equinox

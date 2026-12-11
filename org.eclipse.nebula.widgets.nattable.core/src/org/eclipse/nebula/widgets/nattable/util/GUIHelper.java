@@ -16,6 +16,8 @@ package org.eclipse.nebula.widgets.nattable.util;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.net.URI;
+import java.net.URISyntaxException;
 import java.net.URL;
 import java.net.URLConnection;
 import java.nio.charset.StandardCharsets;
@@ -408,14 +410,14 @@ public final class GUIHelper {
 
                 // check if there is a upscaled image available
                 try {
-                    URL scaleURL = new URL(base + getScalingImageSuffix() + ext);
+                    URL scaleURL = new URI(base + getScalingImageSuffix() + ext).toURL();
                     URLConnection con = scaleURL.openConnection();
                     con.connect();
                     // as the connection could be established, the file exists
                     // this check is working in plain SWT as well as in the OSGi
                     // context
                     JFaceResources.getImageRegistry().put(internalKey, ImageDescriptor.createFromURL(scaleURL));
-                } catch (IOException e) {
+                } catch (IOException | URISyntaxException e) {
                     // if there is no upscaled image available, we upscale
                     // ourself
                     ImageData imageData = ImageDescriptor.createFromURL(url).getImageData(100);
@@ -621,10 +623,37 @@ public final class GUIHelper {
      * @since 2.0
      */
     public static URL getInternalImageUrl(String imageName, boolean needScaling, boolean forDisplayDPI) {
+        return getInternalImageUrl(imageName, needScaling, forDisplayDPI, false);
+    }
+
+    /**
+     * Searches for the image with the given filename in the NatTable internal
+     * image resource folder with file extensions <i>.png</i> and <i>.gif</i>.
+     *
+     * @param imageName
+     *            The filename of the image (without extension)
+     * @param needScaling
+     *            <code>true</code> in case the scaled version is requested,
+     *            <code>false</code> if the original version is requested.
+     * @param forDisplayDPI
+     *            Whether the display DPI or the configured DPI should be
+     *            considered.
+     * @param skipSvg
+     *            Whether to skip SVG resolution or not. If set to
+     *            <code>true</code> the SVG resolution will be skipped, if set
+     *            to <code>false</code> the SVG resolution will be performed if
+     *            supported.
+     * @return The URL of the internal NatTable image or <code>null</code> if
+     *         there is no image found for the given name at the internal image
+     *         resource location.
+     *
+     * @since 2.8
+     */
+    public static URL getInternalImageUrl(String imageName, boolean needScaling, boolean forDisplayDPI, boolean skipSvg) {
         for (String dir : IMAGE_DIRS) {
             for (String ext : IMAGE_EXTENSIONS) {
 
-                if (SVG_FILE_EXTENSION.equals(ext) && !isSvgSupported()) {
+                if (SVG_FILE_EXTENSION.equals(ext) && (skipSvg || !isSvgSupported())) {
                     // skip SVG resolution
                     continue;
                 }
