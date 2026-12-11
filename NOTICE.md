@@ -35,7 +35,7 @@ Eclipse Collections 13.0.0
  * Project: https://www.eclipse.org/collections/
  * Source: https://github.com/eclipse/eclipse-collections
 
-GlazedLists 1.11
+GlazedLists 1.12
 
  * License: MPL-2.0 AND Apache-2.0
  * Project: http://www.glazedlists.com/
@@ -47,13 +47,13 @@ Eclipse Nebula 3.4.0 (CWT 1.2.0, CDateTime 1.6.0, RichText 1.7.0)
  * Project: https://www.eclipse.org/nebula/
  * Source: https://github.com/eclipse/nebula
 
-Apache Commons Collections 4.5.0
+Apache Commons Collections 4.6.0
 
  * License: Apache-2.0
  * Project: https://commons.apache.org/proper/commons-collections/
  * Source: https://github.com/apache/commons-collections
 
-Apache Commons Codec 1.21.0
+Apache Commons Codec 1.23.0
 
  * License: Apache-2.0
  * Project: https://commons.apache.org/proper/commons-codec/
@@ -64,12 +64,12 @@ Apache Commons Math 3.6.1
  * License: Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause
  * Project: https://commons.apache.org/proper/commons-math/
 
-Apache POI 5.5.1
+Apache POI 6.0.0
 
  * License: Apache-2.0 AND MIT AND BSD-3-Clause AND EPL-1.0
  * Project: https://poi.apache.org/
 
-SLF4J API 2.0.17
+SLF4J API 2.0.20
 
  * License: MIT
  * Project: https://www.slf4j.org/

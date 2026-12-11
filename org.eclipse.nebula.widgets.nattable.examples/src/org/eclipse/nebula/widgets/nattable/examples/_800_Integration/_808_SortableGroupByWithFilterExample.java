@@ -241,25 +241,6 @@ public class _808_SortableGroupByWithFilterExample extends AbstractNatExample {
         natTable.setConfigRegistry(configRegistry);
         natTable.addConfiguration(new DefaultNatTableStyleConfiguration());
 
-        // add some additional styling
-        natTable.addConfiguration(new AbstractRegistryConfiguration() {
-
-            @Override
-            public void configureRegistry(IConfigRegistry configRegistry) {
-                configRegistry.registerConfigAttribute(
-                        CellConfigAttributes.CELL_PAINTER,
-                        new CheckBoxPainter(),
-                        DisplayMode.NORMAL,
-                        ColumnLabelAccumulator.COLUMN_LABEL_PREFIX + 4);
-
-                configRegistry.registerConfigAttribute(
-                        CellConfigAttributes.DISPLAY_CONVERTER,
-                        new DefaultDoubleDisplayConverter(),
-                        DisplayMode.NORMAL,
-                        ColumnLabelAccumulator.COLUMN_LABEL_PREFIX + 3);
-            }
-        });
-
         // add sorting configuration
         natTable.addConfiguration(new SingleClickSortConfiguration());
 
@@ -330,6 +311,18 @@ public class _808_SortableGroupByWithFilterExample extends AbstractNatExample {
             @Override
             public void createPainterInstances() {
                 super.createPainterInstances();
+
+                configRegistry.registerConfigAttribute(
+                        CellConfigAttributes.CELL_PAINTER,
+                        new CheckBoxPainter(),
+                        DisplayMode.NORMAL,
+                        ColumnLabelAccumulator.COLUMN_LABEL_PREFIX + 4);
+
+                configRegistry.registerConfigAttribute(
+                        CellConfigAttributes.DISPLAY_CONVERTER,
+                        new DefaultDoubleDisplayConverter(),
+                        DisplayMode.NORMAL,
+                        ColumnLabelAccumulator.COLUMN_LABEL_PREFIX + 3);
 
                 TreeImagePainter treeImagePainter =
                         new TreeImagePainter(

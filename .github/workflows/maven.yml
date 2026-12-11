@@ -7,7 +7,7 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
-    name: Java 21 compile
+    name: Java 25 compile
     permissions:
       contents: read
     steps:
@@ -19,17 +19,18 @@ jobs:
         java-version: |
           17
           21
+          25
         distribution: 'temurin' # See 'Supported distributions' for available options
         cache: maven
     - name: Set up Maven
       uses: stCarolas/setup-maven@v5
       with:
-        maven-version: 3.9.14
+        maven-version: 3.9.16
     - name: Install xvfb
       run: sudo apt-get install xvfb
     - name: Build NatTable with Javadoc
       env:
-       JAVA_HOME: ${{ env.JAVA_HOME_21_X64 }}
+       JAVA_HOME: ${{ env.JAVA_HOME_25_X64 }}
       run: | 
         cp .github/toolchains.xml ~/.m2/toolchains.xml
         xvfb-run mvn clean compile javadoc:aggregate verify

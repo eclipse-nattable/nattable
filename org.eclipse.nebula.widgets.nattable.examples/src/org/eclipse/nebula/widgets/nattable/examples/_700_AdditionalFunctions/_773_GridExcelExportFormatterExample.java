@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2013, 2024 Dirk Fauth and others.
+ * Copyright (c) 2013, 2026 Dirk Fauth and others.
  *
  * This program and the accompanying materials are made
  * available under the terms of the Eclipse Public License 2.0
@@ -272,10 +272,12 @@ public class _773_GridExcelExportFormatterExample extends AbstractNatExample {
                         // alternatively a String or any other value could be
                         // returned, e.g.
                         // return ((Boolean) data).booleanValue() ? "X" : "";
+                        // Note that POI can't export SVG images, so you need to
+                        // use PNG or JPEG images for export.
                         if ((Boolean) data) {
-                            return GUIHelper.getInternalImageUrl("checked").openStream();
+                            return GUIHelper.getInternalImageUrl("checked", false, false, true).openStream();
                         }
-                        return GUIHelper.getInternalImageUrl("unchecked").openStream();
+                        return GUIHelper.getInternalImageUrl("unchecked", false, false, true).openStream();
                     } else if (data instanceof Date) {
                         // return the Date object directly to ensure Date type
                         // in export
